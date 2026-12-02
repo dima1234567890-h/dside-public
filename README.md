@@ -8,10 +8,10 @@
 
 ## Запуск
 
-На GitHub нажми **Code → Download ZIP**. Распакуй ZIP, открой папку репозитория в терминале и выполни команды для Linux x86-64.
+[Скачать DSIDE для Linux x86-64](https://github.com/dima1234567890-h/dside-public/releases/tag/linux-preview).
+Распакуй архив целиком и запусти файл `DSIDE` внутри папки `DSIDE`.
 
 ```bash
-cat DSIDE-linux-x86_64.tar.gz.part-* > DSIDE-linux-x86_64.tar.gz
 tar -xzf DSIDE-linux-x86_64.tar.gz
 ./DSIDE/DSIDE
 ```
