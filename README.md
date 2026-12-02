@@ -8,4 +8,10 @@
 
 ## Запуск
 
-Архив для Linux x86-64 лежит в разделе Releases. Распакуй его целиком и запусти файл `DSIDE` внутри папки `DSIDE`.
+На GitHub нажми **Code → Download ZIP**. Распакуй ZIP, открой папку репозитория в терминале и выполни команды для Linux x86-64.
+
+```bash
+cat DSIDE-linux-x86_64.tar.gz.part-* > DSIDE-linux-x86_64.tar.gz
+tar -xzf DSIDE-linux-x86_64.tar.gz
+./DSIDE/DSIDE
+```
