@@ -20,6 +20,3 @@ tar -xzf DSIDE-linux-x86_64.tar.gz
 
 ![Редактор DSIDE с примером Python](images/dside-editor.png)
 
-Подсказки в редакторе.
-
-![Автодополнение Python в DSIDE](images/dside-completion.png)
